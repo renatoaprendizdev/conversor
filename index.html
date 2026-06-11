@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <main>
+
+        <h1>💱 Conversor de Moedas</h1>
+
+        <label>
+            Converter de
+            <select id="moeda-de">
+                <option value="BRL">Real Brasileiro</option>
+                <option value="USD">Dólar Americano</option>
+                <option value="EUR">Euro</option>
+                <option value="GBP">Libra Esterlina</option>
+                <option value="JPY">Iene Japonês</option>
+            </select>
+        </label>
+
+        <label>
+            Converter para
+            <select id="moeda-para">
+                <option value="USD">Dólar Americano</option>
+                <option value="EUR">Euro</option>
+                <option value="GBP">Libra Esterlina</option>
+                <option value="JPY">Iene Japonês</option>
+                <option value="BRL">Real Brasileiro</option>
+            </select>
+        </label>
+
+        <label>
+            Valor
+            <input type="number"
+                   id="valor"
+                   placeholder="Digite um valor">
+        </label>
+
+        <button id="converter">
+            Converter
+        </button>
+
+        <button id="trocar">
+            ⇄ Inverter Moedas
+        </button>
+
+        <section>
+
+            <div class="moeda-box">
+
+                <img id="img-moeda-de"
+                    src="./img/1.png">
+
+                <p id="nome-moeda-de">
+                    Real Brasileiro
+                </p>
+
+                <h2 id="valor-moeda-de">
+                    R$ 0,00
+                </h2>
+
+            </div>
+
+            <span class="seta">
+                ↓
+            </span>
+
+            <div class="moeda-box">
+
+                <img id="img-moeda-para"
+                    src="./img/4.png">
+
+                <p id="nome-moeda-para">
+                    Dólar Americano
+                </p>
+
+                <h2 id="valor-moeda-para">
+                    US$ 0,00
+                </h2>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
